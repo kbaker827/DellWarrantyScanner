@@ -1,5 +1,7 @@
 # Dell Warranty Scanner
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 A standalone Windows desktop application that scans your network for Dell systems and retrieves warranty expiration dates for each one via the Dell TechDirect API. Includes a manual service tag lookup tab for querying individual systems or bulk lists.
 
 ---
